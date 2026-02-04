@@ -1,1 +1,1 @@
-# GTLJordan2024.github.io
+# GTLBahrain2026.github.io
